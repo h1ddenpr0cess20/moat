@@ -3,7 +3,7 @@ import { heightAt } from '../world/world.js';
 import { CENTER, GROUND, ROAD, WATER_LEVEL } from '../config.js';
 import { Batch, Mesher } from 'madness-engine/mesher';
 import { castsShadow } from './materials.js';
-import { PALETTE } from 'madness-engine/buildings/common';
+import { PALETTE } from 'madness-classics/buildings/common';
 import { freeTree } from './dispose.js';
 
 /**

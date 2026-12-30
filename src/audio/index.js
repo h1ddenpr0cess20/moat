@@ -1,4 +1,4 @@
-import { NOTE, createAudio } from 'madness-engine/audio';
+import { NOTE, createAudio } from 'madness-classics/audio';
 import { pickSettings, saveSlot } from 'madness-engine/storage';
 import { hash2 } from '../rng.js';
 import { calendar } from '../sim/calendar.js';
